@@ -1,0 +1,206 @@
+timestamp,kondisi,expected,detected,confidence,action,benar,inference_ms
+2026-12-17T15:43:47.368,terang,none,none,0.0,FORWARD,1,3787.3
+2026-12-17T15:43:48.372,terang,none,none,0.0,FORWARD,1,53.2
+2026-12-17T15:43:49.383,terang,none,none,0.0,FORWARD,1,54.3
+2026-12-17T15:43:50.402,terang,none,none,0.0,FORWARD,1,52.3
+2026-12-17T15:43:51.463,terang,none,none,0.0,FORWARD,1,55.8
+2026-12-17T15:43:52.474,terang,none,none,0.0,FORWARD,1,52.8
+2026-12-17T15:43:53.528,terang,none,none,0.0,FORWARD,1,52.6
+2026-12-17T15:43:54.529,terang,none,none,0.0,FORWARD,1,50.2
+2026-12-17T15:43:55.610,terang,none,none,0.0,FORWARD,1,58.4
+2026-12-17T15:43:56.663,terang,none,none,0.0,FORWARD,1,53.3
+2026-12-17T15:43:57.666,terang,none,none,0.0,FORWARD,1,50.5
+2026-12-17T15:43:58.753,terang,none,none,0.0,FORWARD,1,84.0
+2026-12-17T16:19:03.636,terang,none,none,0.0,FORWARD,1,4417.9
+2026-12-17T16:19:04.637,terang,none,none,0.0,FORWARD,1,68.9
+2026-12-17T16:19:05.702,terang,none,none,0.0,FORWARD,1,64.5
+2026-12-17T16:19:06.780,terang,none,cell phone,0.55,STOP,0,66.9
+2026-12-17T16:19:07.874,terang,none,none,0.0,FORWARD,1,57.2
+2026-12-17T16:19:08.973,terang,none,none,0.0,FORWARD,1,53.7
+2026-12-17T16:19:10.081,terang,none,none,0.0,FORWARD,1,56.5
+2026-12-17T16:19:11.183,terang,none,none,0.0,FORWARD,1,54.8
+2026-12-17T16:19:12.209,terang,none,none,0.0,FORWARD,1,56.7
+2026-12-17T16:19:13.219,terang,none,none,0.0,FORWARD,1,58.5
+2026-12-17T16:19:14.227,terang,none,bottle,0.63,TURN_RIGHT,0,57.6
+2026-12-17T16:19:15.279,terang,none,bottle,0.89,TURN_RIGHT,0,54.6
+2026-12-17T16:19:16.289,terang,none,bottle,0.89,TURN_RIGHT,0,56.6
+2026-12-17T16:19:17.294,terang,none,bottle,0.92,TURN_RIGHT,0,54.3
+2026-12-17T16:19:18.306,terang,none,none,0.0,FORWARD,1,56.8
+2026-12-17T16:19:19.357,terang,none,none,0.0,FORWARD,1,52.4
+2026-12-17T16:19:20.432,terang,none,none,0.0,FORWARD,1,80.3
+2026-12-17T16:19:54.574,terang,none,none,0.0,FORWARD,1,3708.9
+2026-12-17T16:19:55.594,terang,none,none,0.0,FORWARD,1,60.8
+2026-12-17T16:19:56.599,terang,none,cell phone,0.63,STOP,0,61.0
+2026-12-17T16:19:57.610,terang,none,cell phone,0.93,STOP,0,58.1
+2026-12-17T16:19:58.658,terang,none,none,0.0,FORWARD,1,52.0
+2026-12-17T16:19:59.663,terang,none,none,0.0,FORWARD,1,55.3
+2026-12-17T16:20:00.669,terang,none,none,0.0,FORWARD,1,51.9
+2026-12-17T16:20:01.722,terang,none,bottle,0.73,TURN_RIGHT,0,63.7
+2026-12-17T16:20:02.762,terang,none,bottle,0.93,TURN_RIGHT,0,55.5
+2026-12-17T16:20:03.805,terang,none,bottle,0.84,TURN_RIGHT,0,56.0
+2026-12-17T16:20:04.847,terang,none,bottle,0.85,TURN_RIGHT,0,54.5
+2026-12-17T16:20:05.854,terang,none,bottle,0.89,TURN_RIGHT,0,54.0
+2026-12-17T16:20:06.909,terang,none,bottle,0.86,TURN_RIGHT,0,53.3
+2026-12-17T16:20:07.924,terang,none,none,0.0,FORWARD,1,59.9
+2026-12-17T16:20:08.989,terang,none,none,0.0,FORWARD,1,53.4
+2026-12-17T16:20:10.035,terang,none,none,0.0,FORWARD,1,58.5
+2026-12-17T16:20:11.087,terang,none,bottle,0.53,TURN_RIGHT,0,54.8
+2026-12-17T16:20:12.123,terang,none,bottle,0.51,TURN_RIGHT,0,80.2
+2026-12-17T16:20:13.186,terang,none,none,0.0,FORWARD,1,59.3
+2026-12-17T16:20:14.191,terang,none,none,0.0,FORWARD,1,54.7
+2026-12-17T16:20:15.195,terang,none,none,0.0,FORWARD,1,53.5
+2026-12-17T16:20:16.199,terang,none,none,0.0,FORWARD,1,57.1
+2026-12-17T16:20:17.208,terang,none,cell phone,0.95,STOP,0,55.9
+2026-12-17T16:20:18.256,terang,none,none,0.0,FORWARD,1,55.6
+2026-12-17T16:20:19.298,terang,none,none,0.0,FORWARD,1,60.8
+2026-12-17T16:20:20.341,terang,none,none,0.0,FORWARD,1,60.8
+2026-12-17T16:20:21.343,terang,none,none,0.0,FORWARD,1,54.4
+2026-12-17T16:20:22.414,terang,none,none,0.0,FORWARD,1,53.2
+2026-12-17T16:20:23.469,terang,none,none,0.0,FORWARD,1,52.2
+2026-12-17T16:20:24.479,terang,none,none,0.0,FORWARD,1,55.0
+2026-12-17T16:20:25.538,terang,none,book,0.58,TURN_LEFT,0,58.1
+2026-12-17T16:20:26.575,terang,none,none,0.0,FORWARD,1,67.0
+2026-12-17T16:20:27.627,terang,none,none,0.0,FORWARD,1,52.7
+2026-12-17T16:20:28.635,terang,none,none,0.0,FORWARD,1,53.2
+2026-12-17T16:20:29.643,terang,none,none,0.0,FORWARD,1,52.4
+2026-12-17T16:20:30.645,terang,none,none,0.0,FORWARD,1,57.2
+2026-12-17T16:20:31.693,terang,none,none,0.0,FORWARD,1,54.8
+2026-12-17T16:20:32.735,terang,none,none,0.0,FORWARD,1,54.3
+2026-12-17T16:20:33.788,terang,none,none,0.0,FORWARD,1,56.2
+2026-12-17T16:20:34.829,terang,none,none,0.0,FORWARD,1,52.8
+2026-12-17T16:20:35.852,terang,none,none,0.0,FORWARD,1,53.0
+2026-12-17T16:20:36.861,terang,none,bottle,0.77,TURN_RIGHT,0,53.2
+2026-12-17T16:20:37.872,terang,none,none,0.0,FORWARD,1,55.8
+2026-12-17T16:20:38.911,terang,none,bottle,0.59,TURN_RIGHT,0,52.5
+2026-12-17T16:20:39.947,terang,none,none,0.0,FORWARD,1,51.8
+2026-12-17T16:20:40.993,terang,none,none,0.0,FORWARD,1,52.2
+2026-12-17T16:20:42.036,terang,none,none,0.0,FORWARD,1,53.1
+2026-12-17T16:20:43.066,terang,none,none,0.0,FORWARD,1,54.4
+2026-12-17T16:20:44.098,terang,none,bottle,0.92,TURN_RIGHT,0,66.3
+2026-12-17T16:20:45.134,terang,none,bottle,0.88,TURN_RIGHT,0,57.0
+2026-12-17T16:20:46.181,terang,none,bottle,0.88,TURN_RIGHT,0,55.7
+2026-12-17T16:20:47.183,terang,none,none,0.0,FORWARD,1,51.2
+2026-12-17T16:20:48.217,terang,none,none,0.0,FORWARD,1,51.5
+2026-12-17T16:21:52.286,terang,none,none,0.0,FORWARD,1,3821.4
+2026-12-17T16:21:53.334,terang,none,none,0.0,FORWARD,1,59.4
+2026-12-17T16:21:54.342,terang,none,none,0.0,FORWARD,1,64.4
+2026-12-17T16:21:55.384,terang,none,none,0.0,FORWARD,1,51.4
+2026-12-17T16:21:56.429,terang,none,cell phone,0.54,STOP,0,57.6
+2026-12-17T16:21:57.439,terang,none,cell phone,0.85,STOP,0,79.7
+2026-12-17T16:21:58.473,terang,none,cell phone,0.91,STOP,0,52.0
+2026-12-17T16:21:59.516,terang,none,none,0.0,FORWARD,1,52.2
+2026-12-17T16:22:00.564,terang,none,none,0.0,FORWARD,1,52.5
+2026-12-17T16:22:01.596,terang,none,none,0.0,FORWARD,1,54.0
+2026-12-17T16:22:02.646,terang,none,bottle,0.58,TURN_RIGHT,0,65.9
+2026-12-17T16:22:03.658,terang,none,bottle,0.64,TURN_RIGHT,0,53.8
+2026-12-17T16:22:04.702,terang,none,bottle,0.62,TURN_RIGHT,0,52.6
+2026-12-17T16:22:05.750,terang,none,none,0.0,FORWARD,1,53.4
+2026-12-17T16:22:06.806,terang,none,bottle,0.65,TURN_RIGHT,0,52.5
+2026-12-17T16:22:07.838,terang,none,none,0.0,FORWARD,1,53.9
+2026-12-17T16:22:08.875,terang,none,none,0.0,FORWARD,1,53.4
+2026-12-17T16:22:09.920,terang,none,bottle,0.91,TURN_RIGHT,0,54.1
+2026-12-17T16:22:10.974,terang,none,none,0.0,FORWARD,1,53.3
+2026-12-17T16:22:11.981,terang,none,bottle,0.59,TURN_RIGHT,0,53.9
+2026-12-17T16:22:12.999,terang,none,none,0.0,FORWARD,1,55.8
+2026-12-17T16:22:14.047,terang,none,bottle,0.6,TURN_RIGHT,0,51.8
+2026-12-17T16:22:15.098,terang,none,bottle,0.76,TURN_RIGHT,0,76.1
+2026-12-17T16:22:16.107,terang,none,bottle,0.82,TURN_RIGHT,0,57.2
+2026-12-17T16:22:17.108,terang,none,none,0.0,FORWARD,1,55.8
+2026-12-17T16:22:18.155,terang,none,none,0.0,FORWARD,1,56.3
+2026-12-17T16:22:19.180,terang,none,none,0.0,FORWARD,1,51.8
+2026-12-17T16:22:20.193,terang,none,none,0.0,FORWARD,1,53.9
+2026-12-17T16:22:21.228,terang,none,none,0.0,FORWARD,1,52.1
+2026-12-17T16:22:22.246,terang,none,none,0.0,FORWARD,1,53.4
+2026-12-17T16:22:23.274,terang,none,none,0.0,FORWARD,1,51.9
+2026-12-17T16:22:24.285,terang,none,none,0.0,FORWARD,1,53.1
+2026-12-17T16:22:25.298,terang,none,none,0.0,FORWARD,1,54.5
+2026-12-17T16:22:26.315,terang,none,none,0.0,FORWARD,1,54.7
+2026-12-17T16:22:27.355,terang,none,none,0.0,FORWARD,1,53.0
+2026-12-17T16:22:28.413,terang,none,none,0.0,FORWARD,1,55.5
+2026-12-17T16:22:29.448,terang,none,none,0.0,FORWARD,1,53.4
+2026-12-17T16:22:30.477,terang,none,none,0.0,FORWARD,1,54.1
+2026-12-17T16:22:31.523,terang,none,none,0.0,FORWARD,1,52.5
+2026-12-17T16:22:32.566,terang,none,none,0.0,FORWARD,1,55.0
+2026-12-17T16:22:33.610,terang,none,none,0.0,FORWARD,1,52.8
+2026-12-17T16:22:34.627,terang,none,none,0.0,FORWARD,1,54.2
+2026-12-17T16:22:35.664,terang,none,none,0.0,FORWARD,1,53.8
+2026-12-17T16:22:36.707,terang,none,none,0.0,FORWARD,1,53.2
+2026-12-17T16:22:37.742,terang,none,none,0.0,FORWARD,1,55.2
+2026-12-17T16:22:38.776,terang,none,none,0.0,FORWARD,1,53.8
+2026-12-17T16:22:39.809,terang,none,none,0.0,FORWARD,1,53.6
+2026-12-17T16:22:40.837,terang,none,book,0.59,TURN_LEFT,0,55.3
+2026-12-17T16:22:41.878,terang,none,none,0.0,FORWARD,1,56.5
+2026-12-17T16:22:42.903,terang,none,none,0.0,FORWARD,1,51.2
+2026-12-17T16:22:43.949,terang,none,none,0.0,FORWARD,1,52.5
+2026-12-17T16:22:44.966,terang,none,none,0.0,FORWARD,1,50.8
+2026-12-17T16:22:45.986,terang,none,none,0.0,FORWARD,1,52.5
+2026-12-17T16:22:47.016,terang,none,cell phone,0.87,STOP,0,55.2
+2026-12-17T16:22:48.041,terang,none,cell phone,0.86,STOP,0,53.7
+2026-12-17T16:23:38.060,terang,none,none,0.0,FORWARD,1,3770.9
+2026-12-17T16:23:39.070,terang,none,none,0.0,FORWARD,1,54.3
+2026-12-17T16:23:40.100,terang,none,none,0.0,FORWARD,1,60.8
+2026-12-17T16:23:41.127,terang,none,none,0.0,FORWARD,1,57.9
+2026-12-17T16:23:42.147,terang,none,none,0.0,FORWARD,1,63.9
+2026-12-17T16:23:43.214,terang,none,none,0.0,FORWARD,1,69.8
+2026-12-17T16:23:44.275,terang,none,none,0.0,FORWARD,1,56.7
+2026-12-17T16:23:45.284,terang,none,none,0.0,FORWARD,1,56.6
+2026-12-17T16:23:46.303,terang,none,bottle,0.52,TURN_RIGHT,0,57.6
+2026-12-17T16:23:47.386,terang,none,bottle,0.82,TURN_RIGHT,0,88.0
+2026-12-17T16:23:48.400,terang,none,bottle,0.88,TURN_RIGHT,0,83.0
+2026-12-17T16:23:49.427,terang,none,bottle,0.75,TURN_RIGHT,0,60.2
+2026-12-17T16:23:50.441,terang,none,bottle,0.62,TURN_RIGHT,0,53.0
+2026-12-17T16:23:51.467,terang,none,bottle,0.83,TURN_RIGHT,0,52.4
+2026-12-17T16:23:52.500,terang,none,bottle,0.77,TURN_RIGHT,0,56.2
+2026-12-17T16:23:53.558,terang,none,bottle,0.81,TURN_RIGHT,0,54.6
+2026-12-17T16:23:54.590,terang,none,none,0.0,FORWARD,1,56.7
+2026-12-17T16:23:55.637,terang,none,none,0.0,FORWARD,1,53.9
+2026-12-17T16:23:56.639,terang,none,none,0.0,FORWARD,1,53.8
+2026-12-17T16:23:57.683,terang,none,none,0.0,FORWARD,1,55.6
+2026-12-17T16:23:58.696,terang,none,cell phone,0.63,STOP,0,53.0
+2026-12-17T16:23:59.725,terang,none,none,0.0,FORWARD,1,67.4
+2026-12-17T16:24:00.747,terang,none,none,0.0,FORWARD,1,58.8
+2026-12-17T16:24:01.790,terang,none,none,0.0,FORWARD,1,53.1
+2026-12-17T16:24:02.842,terang,none,none,0.0,FORWARD,1,56.5
+2026-12-17T16:24:03.872,terang,none,none,0.0,FORWARD,1,52.1
+2026-12-17T16:24:04.884,terang,none,none,0.0,FORWARD,1,63.9
+2026-12-17T16:24:05.900,terang,none,none,0.0,FORWARD,1,59.9
+2026-12-17T16:24:06.904,terang,none,none,0.0,FORWARD,1,54.4
+2026-12-17T16:24:07.910,terang,none,none,0.0,FORWARD,1,52.4
+2026-12-17T16:24:08.910,terang,none,none,0.0,FORWARD,1,55.8
+2026-12-17T16:24:09.915,terang,none,none,0.0,FORWARD,1,56.4
+2026-12-17T16:24:10.953,terang,none,none,0.0,FORWARD,1,53.7
+2026-12-17T16:24:11.984,terang,none,none,0.0,FORWARD,1,52.0
+2026-12-17T16:24:13.026,terang,none,none,0.0,FORWARD,1,56.0
+2026-12-17T16:24:14.063,terang,none,none,0.0,FORWARD,1,51.2
+2026-12-17T16:24:15.115,terang,none,cell phone,0.85,STOP,0,53.3
+2026-12-17T16:24:16.164,terang,none,cell phone,0.75,STOP,0,55.8
+2026-12-17T16:24:17.207,terang,none,cell phone,0.82,STOP,0,57.0
+2026-12-17T16:24:18.264,terang,none,cell phone,0.81,STOP,0,57.9
+2026-12-17T16:24:19.284,terang,none,cell phone,0.85,STOP,0,64.4
+2026-12-17T16:24:20.299,terang,none,cell phone,0.71,STOP,0,53.9
+2026-12-17T16:24:21.302,terang,none,none,0.0,FORWARD,1,55.3
+2026-12-17T16:24:22.352,terang,none,cell phone,0.84,STOP,0,54.8
+2026-12-17T16:24:23.401,terang,none,cell phone,0.65,STOP,0,52.8
+2026-12-17T16:24:24.438,terang,none,cell phone,0.77,STOP,0,53.6
+2026-12-17T16:24:25.443,terang,none,cell phone,0.87,STOP,0,56.0
+2026-12-17T16:24:26.461,terang,none,cell phone,0.76,STOP,0,58.5
+2026-12-17T16:24:27.511,terang,none,cell phone,0.82,STOP,0,52.9
+2026-12-17T16:24:28.564,terang,none,none,0.0,FORWARD,1,62.1
+2026-12-17T16:24:29.597,terang,none,cell phone,0.56,STOP,0,52.8
+2026-12-17T16:24:30.659,terang,none,cell phone,0.67,STOP,0,59.5
+2026-12-17T16:24:31.714,terang,none,cell phone,0.7,STOP,0,53.2
+2026-12-17T16:24:32.715,terang,none,cell phone,0.62,STOP,0,52.2
+2026-12-17T16:24:33.751,terang,none,none,0.0,FORWARD,1,55.6
+2026-12-17T16:24:34.798,terang,none,none,0.0,FORWARD,1,55.6
+2026-12-17T16:24:35.831,terang,none,none,0.0,FORWARD,1,53.8
+2026-12-17T16:24:36.861,terang,none,none,0.0,FORWARD,1,53.2
+2026-12-17T16:24:37.895,terang,none,none,0.0,FORWARD,1,51.8
+2026-12-17T16:24:38.908,terang,none,none,0.0,FORWARD,1,54.0
+2026-12-17T16:24:39.936,terang,none,book,0.86,TURN_LEFT,0,54.1
+2026-12-17T16:24:40.979,terang,none,book,0.5,TURN_LEFT,0,54.8
+2026-12-17T16:24:42.015,terang,none,book,0.57,TURN_LEFT,0,53.5
+2026-12-17T16:24:43.049,terang,none,book,0.62,TURN_LEFT,0,52.6
+2026-12-17T16:24:44.065,terang,none,none,0.0,FORWARD,1,52.3
+2026-12-17T16:24:45.101,terang,none,none,0.0,FORWARD,1,51.4
+2026-12-17T16:24:46.129,terang,none,none,0.0,FORWARD,1,53.9
+2026-12-17T16:24:47.166,terang,none,none,0.0,FORWARD,1,57.2
