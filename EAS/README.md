@@ -9,8 +9,6 @@ Deteksi objek real-time dengan webcam untuk mengendalikan gerak robot ESP32 mela
 ![ESP32](https://img.shields.io/badge/ESP32-Arduino-E7352C?logo=arduino&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5.1-5C3EE8?logo=opencv&logoColor=white)
 
-UAS Robotika | [Nama] | [NIM] | [Kampus]
-
 </div>
 
 ---
